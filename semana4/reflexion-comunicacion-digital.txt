@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital responsable – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: David Casanova
+Fecha: 6 de mayo del 2026
+Nombre de la rama: david_casanova
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,7 @@ En tu respuesta menciona al menos dos de estas ideas:
 - transparencia
 
 Respuesta:
+Una comunidad necesita herramientas digitales claras para que todos entiendan la información y se evite la desinformación. 
+Además, permiten la participación ciudadana al dar espacio para opinar y enviar propuestas. Esto fortalece la confianza 
+comunitaria, porque las personas sienten que son escuchadas. También ayudan a mantener una convivencia digital
+más respetuosa y organizada.

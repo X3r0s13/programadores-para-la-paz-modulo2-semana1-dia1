@@ -1,47 +1,51 @@
 Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: David Casanova
+Fecha: 6 de mayo del 2026
+Nombre de la rama: david_casanova
 
 Responde con tus propias palabras.
 
 1. ¿Qué es Express?
 
-Respuesta:
+Respuesta: Es un framework de Node.js que facilita la creación de servidores y aplicaciones web, 
+haciendo más simple manejar rutas y peticiones.
 
 2. ¿Qué diferencia básica hay entre Node.js y Express?
 
-Respuesta:
+Respuesta: Node.js es el entorno que permite ejecutar JavaScript fuera del navegador, mientras que Express 
+es una herramienta que se usa dentro de Node.js para crear servidores de forma más sencilla.
 
 3. ¿Qué hace el comando npm install express?
 
-Respuesta:
+Respuesta: Instala Express dentro del proyecto, descargándolo para poder usarlo en el código.
 
 4. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: Ejecuta el servidor de la aplicación, es decir, inicia el proyecto para que funcione y pueda recibir peticiones.
 
 5. ¿Qué es una ruta en Express?
 
-Respuesta:
+Respuesta: Es como una dirección dentro del servidor que define qué debe hacer cuando alguien entra a esa ruta.
 
 6. ¿Para qué usamos una ruta GET?
 
-Respuesta:
+Respuesta: La usamos cuando queremos ver o pedir información al servidor, sin cambiar nada.
 
 7. ¿Para qué usamos una ruta POST?
 
-Respuesta:
+Respuesta: Se usa para enviar información al servidor, como cuando mandas 
+una propuesta o llenas un formulario y quieres que se guarde.
 
 8. ¿Qué significa req en una ruta?
 
-Respuesta:
+Respuesta: Es todo lo que el cliente le manda al servidor, como datos, información o lo que escribió en un formulario.
 
 9. ¿Qué significa res en una ruta?
 
-Respuesta:
+Respuesta: Es lo que el servidor devuelve al cliente, puede ser una respuesta, datos o un mensaje.
 
 10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
 
-Respuesta:
+Respuesta: Permite crear plataformas donde las personas pueden consultar información y enviar propuestas, 
+facilitando la comunicación, la participación y la organización de la comunidad.
